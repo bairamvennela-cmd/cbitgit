@@ -1,2 +1,3 @@
 this is git workshop
 chaitanya bharthi institute of technology
+git and github workshop
